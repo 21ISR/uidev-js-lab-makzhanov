@@ -16,5 +16,17 @@ const products = [
   { name: "Клавиатура", price: 3500 },
   { name: "Наушники", price: 8000 }
 ]
-const cheap = products.filter(p=> p.price < 10000).map(p => p.name).reduce((acc, p)=> acc +p.price, 0)
-console.log()
+const cheap = products.filter(p=> p.price < 10000);
+// .map(p => p.name).reduce((acc, p)=> acc +p.price, 0)
+console.log("4.1 дешевле 10000", cheap);
+
+const names = products.map(p => p.name);
+console.log("4.2 nzvaniye", names);
+
+const total = products.reduce((acc, p)=> acc +p.price, 0);
+console.log("4.3 itogo", total);
+
+
+const nums = [12, 45, 7, 33, 18];
+console.log("5.1 hotabi odno > 40",nums.some(n => n>40));
+console.log("5.2 vse > 5", nums.every(n => n >5));
